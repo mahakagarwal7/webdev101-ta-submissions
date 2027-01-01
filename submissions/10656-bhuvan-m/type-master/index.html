@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeMaster — Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <header class="header">
+        <div>
+          <p class="eyebrow">TYPING SPEED TEST</p>
+          <h1>Type<span>Master</span></h1>
+        </div>
+
+        <div class="header-actions">
+          <button id="theme-toggle" class="utility-button" type="button">
+            ☀ Light mode
+          </button>
+
+          <label class="sound-control">
+            <input type="checkbox" id="sound-toggle" checked />
+            <span class="toggle"></span>
+            Sound
+          </label>
+        </div>
+      </header>
+
+      <section class="settings">
+        <div class="setting-group">
+          <label for="time-mode">Time</label>
+          <select id="time-mode">
+            <option value="15">15 seconds</option>
+            <option value="30" selected>30 seconds</option>
+            <option value="60">60 seconds</option>
+            <option value="120">120 seconds</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label class="toggle-label">
+            <input type="checkbox" id="punctuation-toggle" />
+            <span class="toggle"></span>
+            Punctuation
+          </label>
+        </div>
+
+        <div class="setting-group">
+          <label class="toggle-label">
+            <input type="checkbox" id="numbers-toggle" />
+            <span class="toggle"></span>
+            Numbers
+          </label>
+        </div>
+      </section>
+
+      <section class="typing-card" id="typing-area">
+        <div class="typing-top">
+          <div>
+            <span class="small-label">TIME LEFT</span>
+            <div class="timer" id="timer">30</div>
+          </div>
+
+          <div class="progress-info">
+            <span class="small-label">PROGRESS</span>
+            <span id="word-progress">0/25 words completed</span>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div id="text-display" class="text-display"></div>
+
+        <input
+          type="text"
+          id="input-field"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          aria-label="Type the displayed text here"
+          placeholder="Start typing here..."
+        />
+
+        <div class="typing-footer">
+          <span id="typing-message">Start typing to begin the test</span>
+          <span>ESC — Restart · TAB + ENTER — Restart</span>
+        </div>
+      </section>
+
+      <section class="live-stats">
+        <div class="stat">
+          <span class="small-label">WPM</span>
+          <strong id="wpm">0</strong>
+        </div>
+
+        <div class="stat">
+          <span class="small-label">ACCURACY</span>
+          <strong id="accuracy">100%</strong>
+        </div>
+
+        <div class="stat">
+          <span class="small-label">CHARACTERS</span>
+          <strong id="character-count">0</strong>
+        </div>
+      </section>
+
+      <section class="best-card">
+        <div>
+          <span class="small-label">PERSONAL BEST</span>
+          <p>Your highest WPM score</p>
+        </div>
+        <strong id="personal-best">0 WPM</strong>
+      </section>
+
+      <section class="results-card">
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">TEST SUMMARY</p>
+            <h2>Your results</h2>
+          </div>
+          <span class="result-status" id="result-status">Not started</span>
+        </div>
+
+        <div class="results-grid">
+          <div class="result-item">
+            <span>Raw WPM</span>
+            <strong id="raw-wpm">0</strong>
+          </div>
+
+          <div class="result-item">
+            <span>Net WPM</span>
+            <strong id="net-wpm">0</strong>
+          </div>
+
+          <div class="result-item">
+            <span>Accuracy</span>
+            <strong id="final-accuracy">0%</strong>
+          </div>
+
+          <div class="result-item">
+            <span>Correct characters</span>
+            <strong id="correct-characters">0</strong>
+          </div>
+
+          <div class="result-item">
+            <span>Incorrect characters</span>
+            <strong id="incorrect-characters">0</strong>
+          </div>
+
+          <div class="result-item">
+            <span>Consistency</span>
+            <strong id="consistency">0%</strong>
+          </div>
+        </div>
+      </section>
+
+      <button id="restart-button" class="restart-button" type="button">
+        ↻ Restart test
+      </button>
+
+      <footer class="footer">
+        <p>TYPEMASTER</p>
+        <p>Practice a little. Improve every day.</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
