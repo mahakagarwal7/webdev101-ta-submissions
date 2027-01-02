@@ -114,6 +114,12 @@ inputField.addEventListener("input", function () {
         endTest();
     }
 });
+inputField.addEventListener("paste", function (event) {
+    event.preventDefault();
+});
+inputField.addEventListener("drop", function (event) {
+    event.preventDefault();
+});
 inputField.addEventListener("focus", function () {
     display.classList.add("focused");
 });
