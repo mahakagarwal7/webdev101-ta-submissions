@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type Master</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151922;color:#e2e8f0;font:16px system-ui,sans-serif;min-height:100vh}main{max-width:850px;margin:auto;padding:clamp(24px,6vw,80px) 24px}h1{font-size:clamp(32px,6vw,56px);margin:8px 0}p{color:#94a3b8}.eyebrow{color:#facc15;letter-spacing:.18em;font-size:12px;font-weight:bold}.stats{display:flex;gap:16px;flex-wrap:wrap;margin:24px 0}.stat{background:#202632;border-radius:12px;padding:14px 20px;flex:1}.stat b{display:block;color:#facc15;font-size:26px}.stat small{color:#94a3b8}.typing{background:#202632;border:1px solid #394456;border-radius:16px;padding:26px;font:24px/1.9 ui-monospace,Consolas,monospace;color:#8491a6;min-height:130px;overflow-wrap:anywhere;white-space:pre-wrap}.correct{color:#86efac}.incorrect{color:#fb7185}.current{text-decoration:underline;text-decoration-color:#facc15;text-underline-offset:5px}#input-field{width:100%;margin-top:16px;padding:13px;background:#202632;border:1px solid #394456;border-radius:9px;color:inherit;font:inherit}button{background:#facc15;color:#151922;border:0;border-radius:9px;padding:11px 18px;font:inherit;font-weight:bold;cursor:pointer}input:focus,button:focus-visible{outline:2px solid #facc15;outline-offset:2px}.typing:not(.focused){opacity:.8}[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">TYPING LAB</div><h1>Type Master</h1>
+<p>Type the text below. The 30-second timer starts when you type your first character.</p>
+<div class="stats"><div class="stat"><small>Time left</small><b id="time">30</b></div></div>
+<div class="typing" id="text"></div>
+<input id="input-field" placeholder="Type here..." autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Typing input">
+<section id="results" hidden><h2>Test results</h2><div class="stats"><div class="stat"><small>WPM</small><b id="wpm">0</b></div><div class="stat"><small>Accuracy</small><b id="accuracy">0%</b></div></div></section>
+<p><button id="reset" type="button">Restart</button></p>
+</main><script src="script.js"></script></body></html>
+
